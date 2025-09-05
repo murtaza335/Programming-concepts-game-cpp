@@ -1,0 +1,57 @@
+﻿  main.cpp
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(154,58): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(154,58): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(154,58): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(154,58): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(154,58): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(255,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,71): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,71): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,71): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,71): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,71): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,63): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,63): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,63): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,63): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(279,63): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(284,49): warning C4018: '>=': signed/unsigned mismatch
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,83): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,83): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,83): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,83): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,83): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,75): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,75): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,75): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,75): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(293,75): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,133): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,133): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,133): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,133): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,133): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,112): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,112): warning C4244:         with
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,112): warning C4244:         [
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,112): warning C4244:             T=float
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(427,112): warning C4244:         ]
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(599,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(599,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(606,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(606,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(617,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(617,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(624,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(624,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(721,31): warning C4018: '<': signed/unsigned mismatch
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(907,40): warning C4305: 'argument': truncation from 'double' to 'float'
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(907,35): warning C4305: 'argument': truncation from 'double' to 'float'
+  Generating code
+  1 of 386 functions ( 0.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  sfml project focp.vcxproj -> E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\Release\sfml project focp.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

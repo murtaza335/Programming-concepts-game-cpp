@@ -1,0 +1,7 @@
+﻿  main.cpp
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(63,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(72,62): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\main.cpp(72,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  sfml project focp.vcxproj -> E:\NUST\SEMESTER 1\FoCP\ESP\sfml project\sfml project focp\Debug\sfml project focp.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
